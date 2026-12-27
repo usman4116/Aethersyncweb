@@ -9,14 +9,14 @@
  */
 
 /** Canonical origin. No trailing slash, no `www` — this is the served host. */
-export const SITE_URL = 'https://ai.theaethersync.com';
+export const SITE_URL = 'https://ide.theaethersync.com';
 
-export const SITE_NAME = 'AetherSync AI';
+export const SITE_NAME = 'AetherSync IDE';
 export const PRODUCT_NAME = 'AetherSync IDE';
 export const ORG_NAME = 'AetherSync Technology';
 
 /** The parent group site and the sign-in portal, linked from header + footer. */
-export const GROUP_URL = 'https://theaethersync.com';
+export const GROUP_URL = 'https://www.theaethersync.com';
 export const LOGIN_URL = 'https://login.theaethersync.com/login';
 export const GITHUB_URL = 'https://github.com/usman4116';
 export const RELEASES_URL = 'https://github.com/usman4116/Async-Login/releases';

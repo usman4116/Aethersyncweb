@@ -4,7 +4,7 @@ import { absoluteUrl, getRoute, SITE_NAME } from './site';
 export interface PageSeoInput {
   /** Route this metadata belongs to, e.g. `/features`. */
   path: string;
-  /** Goes through the `%s | AetherSync AI` template in the root layout. */
+  /** Goes through the `%s | AetherSync IDE` template in the root layout. */
   title: string;
   description: string;
   keywords?: string[];

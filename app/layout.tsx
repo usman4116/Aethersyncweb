@@ -15,7 +15,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    default: 'AetherSync IDE — Autonomous AI Code Editor | AetherSync AI',
+    default: 'AetherSync IDE — Autonomous AI Code Editor & Coding Agent',
     template: `%s | ${SITE_NAME}`,
   },
   description:
@@ -185,7 +185,7 @@ export default function RootLayout({
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         name: SITE_NAME,
-        alternateName: ['AetherSync IDE', 'Aethersync AI'],
+        alternateName: ['AetherSync AI', 'Aethersync IDE'],
         url: SITE_URL,
         publisher: { '@id': `${SITE_URL}/#organization` },
         inLanguage: 'en-US',

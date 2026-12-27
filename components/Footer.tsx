@@ -150,7 +150,7 @@ export function Footer() {
               href={SITE_URL}
               className="font-mono transition-colors duration-300 ease-cine hover:text-foreground"
             >
-              ai.theaethersync.com
+              ide.theaethersync.com
             </a>
           </div>
         </div>
